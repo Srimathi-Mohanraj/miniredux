@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/miniredux/static/css/main.f9d8cedd.css",
+    "main.js": "/miniredux/static/js/main.1da2b672.js",
+    "index.html": "/miniredux/index.html",
+    "main.f9d8cedd.css.map": "/miniredux/static/css/main.f9d8cedd.css.map",
+    "main.1da2b672.js.map": "/miniredux/static/js/main.1da2b672.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f9d8cedd.css",
+    "static/js/main.1da2b672.js"
+  ]
+}
